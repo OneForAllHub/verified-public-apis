@@ -1,20 +1,7 @@
 {
-  "updated_at": "2026-11-29T12:44:45Z",
+  "updated_at": "2026-11-29T18:33:17Z",
   "count": 40,
   "apis": [
-    {
-      "name": "OpenRouter Models API",
-      "category": "AI",
-      "auth": "No",
-      "https": "Yes",
-      "cors": "Yes",
-      "test_url": "https://openrouter.ai/api/v1/models",
-      "docs": "https://openrouter.ai/docs",
-      "description": "Live catalog of LLM models & pricing",
-      "status": "UP",
-      "http_code": 200,
-      "latency_ms": 19
-    },
     {
       "name": "Hugging Face Hub API",
       "category": "AI",
@@ -26,59 +13,20 @@
       "description": "Models, datasets & spaces metadata",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 42
+      "latency_ms": 29
     },
     {
-      "name": "PyPI JSON API",
-      "category": "Developer",
+      "name": "OpenRouter Models API",
+      "category": "AI",
       "auth": "No",
       "https": "Yes",
       "cors": "Yes",
-      "test_url": "https://pypi.org/pypi/requests/json",
-      "docs": "https://warehouse.pypa.io/api-reference/json.html",
-      "description": "Python package index metadata",
+      "test_url": "https://openrouter.ai/api/v1/models",
+      "docs": "https://openrouter.ai/docs",
+      "description": "Live catalog of LLM models & pricing",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 15
-    },
-    {
-      "name": "NPM Registry",
-      "category": "Developer",
-      "auth": "No",
-      "https": "Yes",
-      "cors": "Yes",
-      "test_url": "https://registry.npmjs.org/express/latest",
-      "docs": "https://github.com/npm/registry/blob/main/docs/REGISTRY-API.md",
-      "description": "JavaScript package metadata",
-      "status": "UP",
-      "http_code": 200,
-      "latency_ms": 37
-    },
-    {
-      "name": "JSONPlaceholder",
-      "category": "Developer",
-      "auth": "No",
-      "https": "Yes",
-      "cors": "Yes",
-      "test_url": "https://jsonplaceholder.typicode.com/todos/1",
-      "docs": "https://jsonplaceholder.typicode.com/",
-      "description": "Fake online REST API for testing",
-      "status": "UP",
-      "http_code": 200,
-      "latency_ms": 65
-    },
-    {
-      "name": "DummyJSON",
-      "category": "Developer",
-      "auth": "No",
-      "https": "Yes",
-      "cors": "Yes",
-      "test_url": "https://dummyjson.com/products/1",
-      "docs": "https://dummyjson.com/docs",
-      "description": "Mock ecommerce, auth & user REST API",
-      "status": "UP",
-      "http_code": 200,
-      "latency_ms": 77
+      "latency_ms": 30
     },
     {
       "name": "HTTPBin",
@@ -91,7 +39,46 @@
       "description": "HTTP request & response testing service",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 114
+      "latency_ms": 54
+    },
+    {
+      "name": "NPM Registry",
+      "category": "Developer",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "test_url": "https://registry.npmjs.org/express/latest",
+      "docs": "https://github.com/npm/registry/blob/main/docs/REGISTRY-API.md",
+      "description": "JavaScript package metadata",
+      "status": "UP",
+      "http_code": 200,
+      "latency_ms": 57
+    },
+    {
+      "name": "JSONPlaceholder",
+      "category": "Developer",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "test_url": "https://jsonplaceholder.typicode.com/todos/1",
+      "docs": "https://jsonplaceholder.typicode.com/",
+      "description": "Fake online REST API for testing",
+      "status": "UP",
+      "http_code": 200,
+      "latency_ms": 67
+    },
+    {
+      "name": "DummyJSON",
+      "category": "Developer",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "test_url": "https://dummyjson.com/products/1",
+      "docs": "https://dummyjson.com/docs",
+      "description": "Mock ecommerce, auth & user REST API",
+      "status": "UP",
+      "http_code": 200,
+      "latency_ms": 80
     },
     {
       "name": "GitHub REST API",
@@ -104,20 +91,20 @@
       "description": "Repositories, issues, and developer metadata",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 133
+      "latency_ms": 118
     },
     {
-      "name": "Rick and Morty API",
-      "category": "Entertainment",
+      "name": "PyPI JSON API",
+      "category": "Developer",
       "auth": "No",
       "https": "Yes",
       "cors": "Yes",
-      "test_url": "https://rickandmortyapi.com/api/character/1",
-      "docs": "https://rickandmortyapi.com/documentation",
-      "description": "Characters, locations & episodes",
+      "test_url": "https://pypi.org/pypi/requests/json",
+      "docs": "https://warehouse.pypa.io/api-reference/json.html",
+      "description": "Python package index metadata",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 58
+      "latency_ms": 175
     },
     {
       "name": "PokeAPI",
@@ -130,33 +117,7 @@
       "description": "RESTful Pokemon encyclopedia",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 65
-    },
-    {
-      "name": "Deck of Cards API",
-      "category": "Entertainment",
-      "auth": "No",
-      "https": "Yes",
-      "cors": "Yes",
-      "test_url": "https://deckofcardsapi.com/api/deck/new/shuffle/?deck_count=1",
-      "docs": "https://deckofcardsapi.com/",
-      "description": "Simulate card decks & draws",
-      "status": "UP",
-      "http_code": 200,
-      "latency_ms": 113
-    },
-    {
-      "name": "Open Trivia DB",
-      "category": "Entertainment",
-      "auth": "No",
-      "https": "Yes",
-      "cors": "Yes",
-      "test_url": "https://opentdb.com/api.php?amount=1",
-      "docs": "https://opentdb.com/api_config.php",
-      "description": "Free trivia questions dataset",
-      "status": "UP",
-      "http_code": 200,
-      "latency_ms": 169
+      "latency_ms": 50
     },
     {
       "name": "Cat Fact Ninja",
@@ -169,20 +130,46 @@
       "description": "Random cat facts JSON API",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 205
+      "latency_ms": 66
     },
     {
-      "name": "Dog CEO API",
+      "name": "Rick and Morty API",
       "category": "Entertainment",
       "auth": "No",
       "https": "Yes",
       "cors": "Yes",
-      "test_url": "https://dog.ceo/api/breeds/image/random",
-      "docs": "https://dog.ceo/dog-api/",
-      "description": "Random dog images by breed",
+      "test_url": "https://rickandmortyapi.com/api/character/1",
+      "docs": "https://rickandmortyapi.com/documentation",
+      "description": "Characters, locations & episodes",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 215
+      "latency_ms": 72
+    },
+    {
+      "name": "Open Trivia DB",
+      "category": "Entertainment",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "test_url": "https://opentdb.com/api.php?amount=1",
+      "docs": "https://opentdb.com/api_config.php",
+      "description": "Free trivia questions dataset",
+      "status": "UP",
+      "http_code": 200,
+      "latency_ms": 102
+    },
+    {
+      "name": "Deck of Cards API",
+      "category": "Entertainment",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "test_url": "https://deckofcardsapi.com/api/deck/new/shuffle/?deck_count=1",
+      "docs": "https://deckofcardsapi.com/",
+      "description": "Simulate card decks & draws",
+      "status": "UP",
+      "http_code": 200,
+      "latency_ms": 138
     },
     {
       "name": "Advice Slip API",
@@ -195,7 +182,7 @@
       "description": "Random advice JSON endpoint",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 342
+      "latency_ms": 296
     },
     {
       "name": "TVMaze",
@@ -208,20 +195,20 @@
       "description": "TV shows & episode schedules",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 382
+      "latency_ms": 325
     },
     {
-      "name": "CoinGecko Prices",
-      "category": "Finance",
+      "name": "Dog CEO API",
+      "category": "Entertainment",
       "auth": "No",
       "https": "Yes",
       "cors": "Yes",
-      "test_url": "https://api.coingecko.com/api/v3/ping",
-      "docs": "https://docs.coingecko.com/",
-      "description": "Cryptocurrency market data & prices",
+      "test_url": "https://dog.ceo/api/breeds/image/random",
+      "docs": "https://dog.ceo/dog-api/",
+      "description": "Random dog images by breed",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 55
+      "latency_ms": 463
     },
     {
       "name": "Frankfurter Exchange Rates",
@@ -234,7 +221,20 @@
       "description": "ECB foreign exchange rates API",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 118
+      "latency_ms": 115
+    },
+    {
+      "name": "CoinGecko Prices",
+      "category": "Finance",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "test_url": "https://api.coingecko.com/api/v3/ping",
+      "docs": "https://docs.coingecko.com/",
+      "description": "Cryptocurrency market data & prices",
+      "status": "UP",
+      "http_code": 200,
+      "latency_ms": 119
     },
     {
       "name": "Open Exchange Rates (ER-API)",
@@ -247,20 +247,7 @@
       "description": "Free JSON currency conversion rates",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 347
-    },
-    {
-      "name": "Sunrise-Sunset API",
-      "category": "Geo",
-      "auth": "No",
-      "https": "Yes",
-      "cors": "Yes",
-      "test_url": "https://api.sunrise-sunset.org/json?lat=36.7201600&lng=-4.4203400",
-      "docs": "https://sunrise-sunset.org/api",
-      "description": "Sunrise and sunset times by coordinates",
-      "status": "UP",
-      "http_code": 200,
-      "latency_ms": 63
+      "latency_ms": 311
     },
     {
       "name": "Zippopotam.us",
@@ -273,20 +260,7 @@
       "description": "Postal codes & geolocation lookup",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 64
-    },
-    {
-      "name": "REST Countries",
-      "category": "Geo",
-      "auth": "No",
-      "https": "Yes",
-      "cors": "Yes",
-      "test_url": "https://restcountries.com/v3.1/alpha/de",
-      "docs": "https://restcountries.com/",
-      "description": "Detailed country metadata & codes",
-      "status": "UP",
-      "http_code": 200,
-      "latency_ms": 103
+      "latency_ms": 45
     },
     {
       "name": "OpenStreetMap Nominatim",
@@ -299,20 +273,33 @@
       "description": "Open geocoding & address search",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 306
+      "latency_ms": 92
     },
     {
-      "name": "ipify Public IP",
-      "category": "Network",
+      "name": "REST Countries",
+      "category": "Geo",
       "auth": "No",
       "https": "Yes",
       "cors": "Yes",
-      "test_url": "https://api.ipify.org?format=json",
-      "docs": "https://www.ipify.org/",
-      "description": "Simple public IPv4/IPv6 lookup",
+      "test_url": "https://restcountries.com/v3.1/alpha/de",
+      "docs": "https://restcountries.com/",
+      "description": "Detailed country metadata & codes",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 46
+      "latency_ms": 125
+    },
+    {
+      "name": "Sunrise-Sunset API",
+      "category": "Geo",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "test_url": "https://api.sunrise-sunset.org/json?lat=36.7201600&lng=-4.4203400",
+      "docs": "https://sunrise-sunset.org/api",
+      "description": "Sunrise and sunset times by coordinates",
+      "status": "UP",
+      "http_code": 200,
+      "latency_ms": 221
     },
     {
       "name": "Cloudflare DNS over HTTPS",
@@ -325,7 +312,20 @@
       "description": "DoH JSON DNS resolver",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 109
+      "latency_ms": 31
+    },
+    {
+      "name": "ipify Public IP",
+      "category": "Network",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "test_url": "https://api.ipify.org?format=json",
+      "docs": "https://www.ipify.org/",
+      "description": "Simple public IPv4/IPv6 lookup",
+      "status": "UP",
+      "http_code": 200,
+      "latency_ms": 49
     },
     {
       "name": "Hacker News API",
@@ -338,7 +338,7 @@
       "description": "Live Hacker News stories & comments",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 156
+      "latency_ms": 94
     },
     {
       "name": "Spaceflight News API",
@@ -351,7 +351,7 @@
       "description": "Spaceflight & aerospace news articles",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 486
+      "latency_ms": 499
     },
     {
       "name": "Wikipedia REST API",
@@ -364,33 +364,7 @@
       "description": "Wikipedia article summaries & media",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 76
-    },
-    {
-      "name": "World Bank API",
-      "category": "Open Data",
-      "auth": "No",
-      "https": "Yes",
-      "cors": "Yes",
-      "test_url": "https://api.worldbank.org/v2/country/all?format=json&per_page=1",
-      "docs": "https://datahelpdesk.worldbank.org/knowledgebase/topics/125589",
-      "description": "Global economic & development indicators",
-      "status": "UP",
-      "http_code": 200,
-      "latency_ms": 83
-    },
-    {
-      "name": "Free Dictionary API",
-      "category": "Open Data",
-      "auth": "No",
-      "https": "Yes",
-      "cors": "Yes",
-      "test_url": "https://api.dictionaryapi.dev/api/v2/entries/en/hello",
-      "docs": "https://dictionaryapi.dev/",
-      "description": "English word definitions & phonetics",
-      "status": "UP",
-      "http_code": 200,
-      "latency_ms": 93
+      "latency_ms": 31
     },
     {
       "name": "Universities List",
@@ -403,7 +377,20 @@
       "description": "Global university names & domains",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 119
+      "latency_ms": 53
+    },
+    {
+      "name": "Free Dictionary API",
+      "category": "Open Data",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "test_url": "https://api.dictionaryapi.dev/api/v2/entries/en/hello",
+      "docs": "https://dictionaryapi.dev/",
+      "description": "English word definitions & phonetics",
+      "status": "UP",
+      "http_code": 200,
+      "latency_ms": 82
     },
     {
       "name": "Nager.Date Public Holidays",
@@ -416,7 +403,20 @@
       "description": "Worldwide public holidays API",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 161
+      "latency_ms": 171
+    },
+    {
+      "name": "World Bank API",
+      "category": "Open Data",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "test_url": "https://api.worldbank.org/v2/country/all?format=json&per_page=1",
+      "docs": "https://datahelpdesk.worldbank.org/knowledgebase/topics/125589",
+      "description": "Global economic & development indicators",
+      "status": "UP",
+      "http_code": 200,
+      "latency_ms": 242
     },
     {
       "name": "Open Library",
@@ -429,7 +429,7 @@
       "description": "Books, authors, and ISBN catalog",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 467
+      "latency_ms": 4481
     },
     {
       "name": "arXiv API",
@@ -442,7 +442,7 @@
       "description": "Scientific preprints & papers",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 104
+      "latency_ms": 86
     },
     {
       "name": "Open Notify ISS Location",
@@ -455,7 +455,20 @@
       "description": "Live International Space Station coordinates",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 1205
+      "latency_ms": 295
+    },
+    {
+      "name": "NASA Open APIs (APOD)",
+      "category": "Science",
+      "auth": "DEMO_KEY",
+      "https": "Yes",
+      "cors": "Yes",
+      "test_url": "https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY",
+      "docs": "https://api.nasa.gov/",
+      "description": "Astronomy picture of the day & space data",
+      "status": "UP",
+      "http_code": 200,
+      "latency_ms": 475
     },
     {
       "name": "OSV Vulnerability DB",
@@ -468,7 +481,7 @@
       "description": "Open source vulnerability database",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 69
+      "latency_ms": 89
     },
     {
       "name": "Open-Meteo Weather",
@@ -481,7 +494,7 @@
       "description": "Free open-source weather forecast API",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 202
+      "latency_ms": 68
     },
     {
       "name": "wttr.in Weather",
@@ -494,20 +507,7 @@
       "description": "Console & JSON weather service",
       "status": "UP",
       "http_code": 200,
-      "latency_ms": 596
-    },
-    {
-      "name": "NASA Open APIs (APOD)",
-      "category": "Science",
-      "auth": "DEMO_KEY",
-      "https": "Yes",
-      "cors": "Yes",
-      "test_url": "https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY",
-      "docs": "https://api.nasa.gov/",
-      "description": "Astronomy picture of the day & space data",
-      "status": "DOWN",
-      "http_code": 500,
-      "latency_ms": 5987
+      "latency_ms": 401
     },
     {
       "name": "SpaceX API",
@@ -520,7 +520,7 @@
       "description": "Launches, rockets, and starlink data",
       "status": "DOWN",
       "http_code": 0,
-      "latency_ms": 12055
+      "latency_ms": 12035
     }
   ]
 }

@@ -1,8 +1,8 @@
 # Verified Public APIs ✅⚡
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--03T08%3A02%3A35Z-brightgreen?style=flat-square)
-![APIs Up](https://img.shields.io/badge/APIs%20Online-38%2F40-success?style=flat-square)
-![Avg Latency](https://img.shields.io/badge/Avg%20Latency-180ms-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--03T13%3A48%3A59Z-brightgreen?style=flat-square)
+![APIs Up](https://img.shields.io/badge/APIs%20Online-37%2F40-success?style=flat-square)
+![Avg Latency](https://img.shields.io/badge/Avg%20Latency-398ms-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
 **Daily automated uptime & latency monitor for free public REST APIs (mostly no-auth).**
@@ -10,50 +10,50 @@
 🌐 **Live Searchable API Directory:** [https://oneforallhub.github.io/verified-public-apis/](https://oneforallhub.github.io/verified-public-apis/)
 📦 **JSON:** [`data/apis_status.json`](https://raw.githubusercontent.com/OneForAllHub/verified-public-apis/main/data/apis_status.json) · **CSV:** [`data/apis_status.csv`](https://raw.githubusercontent.com/OneForAllHub/verified-public-apis/main/data/apis_status.csv)
 
-## Verified Public APIs (38/40 Healthy)
+## Verified Public APIs (37/40 Healthy)
 
 | Status | API | Category | Auth | HTTP | Latency | Description |
 | --- | --- | --- | --- | ---: | ---: | --- |
-| ✅ UP | [OpenRouter Models API](https://openrouter.ai/docs) | AI | `No` | `200` | 29 ms | Live catalog of LLM models & pricing |
-| ✅ UP | [Hugging Face Hub API](https://huggingface.co/docs/hub/api) | AI | `No` | `200` | 71 ms | Models, datasets & spaces metadata |
+| ✅ UP | [OpenRouter Models API](https://openrouter.ai/docs) | AI | `No` | `200` | 32 ms | Live catalog of LLM models & pricing |
+| ✅ UP | [Hugging Face Hub API](https://huggingface.co/docs/hub/api) | AI | `No` | `200` | 114 ms | Models, datasets & spaces metadata |
+| ✅ UP | [JSONPlaceholder](https://jsonplaceholder.typicode.com/) | Developer | `No` | `200` | 34 ms | Fake online REST API for testing |
 | ✅ UP | [PyPI JSON API](https://warehouse.pypa.io/api-reference/json.html) | Developer | `No` | `200` | 36 ms | Python package index metadata |
-| ✅ UP | [NPM Registry](https://github.com/npm/registry/blob/main/docs/REGISTRY-API.md) | Developer | `No` | `200` | 46 ms | JavaScript package metadata |
-| ✅ UP | [JSONPlaceholder](https://jsonplaceholder.typicode.com/) | Developer | `No` | `200` | 55 ms | Fake online REST API for testing |
-| ✅ UP | [DummyJSON](https://dummyjson.com/docs) | Developer | `No` | `200` | 88 ms | Mock ecommerce, auth & user REST API |
-| ✅ UP | [HTTPBin](https://httpbin.org/) | Developer | `No` | `200` | 118 ms | HTTP request & response testing service |
-| ✅ UP | [GitHub REST API](https://docs.github.com/en/rest) | Developer | `Optional` | `200` | 173 ms | Repositories, issues, and developer metadata |
-| ✅ UP | [PokeAPI](https://pokeapi.co/docs/v2) | Entertainment | `No` | `200` | 80 ms | RESTful Pokemon encyclopedia |
-| ✅ UP | [Rick and Morty API](https://rickandmortyapi.com/documentation) | Entertainment | `No` | `200` | 106 ms | Characters, locations & episodes |
-| ✅ UP | [Deck of Cards API](https://deckofcardsapi.com/) | Entertainment | `No` | `200` | 215 ms | Simulate card decks & draws |
-| ✅ UP | [Open Trivia DB](https://opentdb.com/api_config.php) | Entertainment | `No` | `200` | 234 ms | Free trivia questions dataset |
-| ✅ UP | [Cat Fact Ninja](https://catfact.ninja/) | Entertainment | `No` | `200` | 257 ms | Random cat facts JSON API |
-| ✅ UP | [TVMaze](https://www.tvmaze.com/api) | Entertainment | `No` | `200` | 386 ms | TV shows & episode schedules |
-| ✅ UP | [Advice Slip API](https://api.adviceslip.com/) | Entertainment | `No` | `200` | 428 ms | Random advice JSON endpoint |
-| ✅ UP | [Dog CEO API](https://dog.ceo/dog-api/) | Entertainment | `No` | `200` | 438 ms | Random dog images by breed |
-| ✅ UP | [CoinGecko Prices](https://docs.coingecko.com/) | Finance | `No` | `200` | 106 ms | Cryptocurrency market data & prices |
-| ✅ UP | [Frankfurter Exchange Rates](https://www.frankfurter.app/docs/) | Finance | `No` | `200` | 248 ms | ECB foreign exchange rates API |
-| ✅ UP | [Open Exchange Rates (ER-API)](https://www.exchangerate-api.com/docs/free) | Finance | `No` | `200` | 378 ms | Free JSON currency conversion rates |
-| ✅ UP | [OpenStreetMap Nominatim](https://nominatim.org/release-docs/latest/api/Overview/) | Geo | `No` | `200` | 83 ms | Open geocoding & address search |
-| ✅ UP | [Zippopotam.us](https://www.zippopotam.us/) | Geo | `No` | `200` | 141 ms | Postal codes & geolocation lookup |
-| ✅ UP | [REST Countries](https://restcountries.com/) | Geo | `No` | `200` | 164 ms | Detailed country metadata & codes |
-| ✅ UP | [Sunrise-Sunset API](https://sunrise-sunset.org/api) | Geo | `No` | `200` | 212 ms | Sunrise and sunset times by coordinates |
-| ✅ UP | [Cloudflare DNS over HTTPS](https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/) | Network | `No` | `200` | 34 ms | DoH JSON DNS resolver |
-| ✅ UP | [ipify Public IP](https://www.ipify.org/) | Network | `No` | `200` | 60 ms | Simple public IPv4/IPv6 lookup |
-| ✅ UP | [Hacker News API](https://github.com/HackerNews/API) | News | `No` | `200` | 171 ms | Live Hacker News stories & comments |
-| ✅ UP | [Spaceflight News API](https://api.spaceflightnewsapi.net/v4/docs/) | News | `No` | `200` | 236 ms | Spaceflight & aerospace news articles |
-| ✅ UP | [Wikipedia REST API](https://en.wikipedia.org/api/rest_v1/) | Open Data | `No` | `200` | 63 ms | Wikipedia article summaries & media |
-| ✅ UP | [World Bank API](https://datahelpdesk.worldbank.org/knowledgebase/topics/125589) | Open Data | `No` | `200` | 67 ms | Global economic & development indicators |
-| ✅ UP | [Free Dictionary API](https://dictionaryapi.dev/) | Open Data | `No` | `200` | 104 ms | English word definitions & phonetics |
-| ✅ UP | [Universities List](https://github.com/Hipo/university-domains-list) | Open Data | `No` | `200` | 158 ms | Global university names & domains |
-| ✅ UP | [Nager.Date Public Holidays](https://date.nager.at/Api) | Open Data | `No` | `200` | 181 ms | Worldwide public holidays API |
-| ✅ UP | [Open Library](https://openlibrary.org/developers/api) | Open Data | `No` | `200` | 287 ms | Books, authors, and ISBN catalog |
-| ✅ UP | [arXiv API](https://info.arxiv.org/help/api/index.html) | Science | `No` | `200` | 148 ms | Scientific preprints & papers |
-| ✅ UP | [Open Notify ISS Location](http://open-notify.org/) | Science | `No` | `200` | 167 ms | Live International Space Station coordinates |
-| ✅ UP | [OSV Vulnerability DB](https://google.github.io/osv.dev/api/) | Security | `No` | `200` | 162 ms | Open source vulnerability database |
-| ✅ UP | [Open-Meteo Weather](https://open-meteo.com/en/docs) | Weather | `No` | `200` | 159 ms | Free open-source weather forecast API |
-| ✅ UP | [wttr.in Weather](https://github.com/chubin/wttr.in) | Weather | `No` | `200` | 758 ms | Console & JSON weather service |
-| ❌ DOWN | [NASA Open APIs (APOD)](https://api.nasa.gov/) | Science | `DEMO_KEY` | `503` | 2544 ms | Astronomy picture of the day & space data |
-| ❌ DOWN | [SpaceX API](https://github.com/r-spacex/SpaceX-API) | Science | `No` | `0` | 12098 ms | Launches, rockets, and starlink data |
+| ✅ UP | [NPM Registry](https://github.com/npm/registry/blob/main/docs/REGISTRY-API.md) | Developer | `No` | `200` | 40 ms | JavaScript package metadata |
+| ✅ UP | [DummyJSON](https://dummyjson.com/docs) | Developer | `No` | `200` | 91 ms | Mock ecommerce, auth & user REST API |
+| ✅ UP | [GitHub REST API](https://docs.github.com/en/rest) | Developer | `Optional` | `200` | 104 ms | Repositories, issues, and developer metadata |
+| ✅ UP | [HTTPBin](https://httpbin.org/) | Developer | `No` | `200` | 232 ms | HTTP request & response testing service |
+| ✅ UP | [PokeAPI](https://pokeapi.co/docs/v2) | Entertainment | `No` | `200` | 62 ms | RESTful Pokemon encyclopedia |
+| ✅ UP | [Rick and Morty API](https://rickandmortyapi.com/documentation) | Entertainment | `No` | `200` | 75 ms | Characters, locations & episodes |
+| ✅ UP | [Cat Fact Ninja](https://catfact.ninja/) | Entertainment | `No` | `200` | 147 ms | Random cat facts JSON API |
+| ✅ UP | [Deck of Cards API](https://deckofcardsapi.com/) | Entertainment | `No` | `200` | 202 ms | Simulate card decks & draws |
+| ✅ UP | [Open Trivia DB](https://opentdb.com/api_config.php) | Entertainment | `No` | `200` | 292 ms | Free trivia questions dataset |
+| ✅ UP | [Dog CEO API](https://dog.ceo/dog-api/) | Entertainment | `No` | `200` | 390 ms | Random dog images by breed |
+| ✅ UP | [TVMaze](https://www.tvmaze.com/api) | Entertainment | `No` | `200` | 506 ms | TV shows & episode schedules |
+| ✅ UP | [Advice Slip API](https://api.adviceslip.com/) | Entertainment | `No` | `200` | 526 ms | Random advice JSON endpoint |
+| ✅ UP | [Frankfurter Exchange Rates](https://www.frankfurter.app/docs/) | Finance | `No` | `200` | 159 ms | ECB foreign exchange rates API |
+| ✅ UP | [CoinGecko Prices](https://docs.coingecko.com/) | Finance | `No` | `200` | 167 ms | Cryptocurrency market data & prices |
+| ✅ UP | [Open Exchange Rates (ER-API)](https://www.exchangerate-api.com/docs/free) | Finance | `No` | `200` | 497 ms | Free JSON currency conversion rates |
+| ✅ UP | [Zippopotam.us](https://www.zippopotam.us/) | Geo | `No` | `200` | 51 ms | Postal codes & geolocation lookup |
+| ✅ UP | [REST Countries](https://restcountries.com/) | Geo | `No` | `200` | 95 ms | Detailed country metadata & codes |
+| ✅ UP | [Sunrise-Sunset API](https://sunrise-sunset.org/api) | Geo | `No` | `200` | 130 ms | Sunrise and sunset times by coordinates |
+| ✅ UP | [OpenStreetMap Nominatim](https://nominatim.org/release-docs/latest/api/Overview/) | Geo | `No` | `200` | 285 ms | Open geocoding & address search |
+| ✅ UP | [ipify Public IP](https://www.ipify.org/) | Network | `No` | `200` | 89 ms | Simple public IPv4/IPv6 lookup |
+| ✅ UP | [Cloudflare DNS over HTTPS](https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/) | Network | `No` | `200` | 196 ms | DoH JSON DNS resolver |
+| ✅ UP | [Hacker News API](https://github.com/HackerNews/API) | News | `No` | `200` | 175 ms | Live Hacker News stories & comments |
+| ✅ UP | [Spaceflight News API](https://api.spaceflightnewsapi.net/v4/docs/) | News | `No` | `200` | 432 ms | Spaceflight & aerospace news articles |
+| ✅ UP | [World Bank API](https://datahelpdesk.worldbank.org/knowledgebase/topics/125589) | Open Data | `No` | `200` | 104 ms | Global economic & development indicators |
+| ✅ UP | [Wikipedia REST API](https://en.wikipedia.org/api/rest_v1/) | Open Data | `No` | `200` | 170 ms | Wikipedia article summaries & media |
+| ✅ UP | [Nager.Date Public Holidays](https://date.nager.at/Api) | Open Data | `No` | `200` | 192 ms | Worldwide public holidays API |
+| ✅ UP | [Universities List](https://github.com/Hipo/university-domains-list) | Open Data | `No` | `200` | 206 ms | Global university names & domains |
+| ✅ UP | [Free Dictionary API](https://dictionaryapi.dev/) | Open Data | `No` | `200` | 332 ms | English word definitions & phonetics |
+| ✅ UP | [Open Library](https://openlibrary.org/developers/api) | Open Data | `No` | `200` | 402 ms | Books, authors, and ISBN catalog |
+| ✅ UP | [arXiv API](https://info.arxiv.org/help/api/index.html) | Science | `No` | `200` | 155 ms | Scientific preprints & papers |
+| ✅ UP | [Open Notify ISS Location](http://open-notify.org/) | Science | `No` | `200` | 7241 ms | Live International Space Station coordinates |
+| ✅ UP | [OSV Vulnerability DB](https://google.github.io/osv.dev/api/) | Security | `No` | `200` | 160 ms | Open source vulnerability database |
+| ✅ UP | [wttr.in Weather](https://github.com/chubin/wttr.in) | Weather | `No` | `200` | 623 ms | Console & JSON weather service |
+| ❌ DOWN | [NASA Open APIs (APOD)](https://api.nasa.gov/) | Science | `DEMO_KEY` | `503` | 2464 ms | Astronomy picture of the day & space data |
+| ❌ DOWN | [SpaceX API](https://github.com/r-spacex/SpaceX-API) | Science | `No` | `0` | 12070 ms | Launches, rockets, and starlink data |
+| ❌ DOWN | [Open-Meteo Weather](https://open-meteo.com/en/docs) | Weather | `No` | `0` | 12025 ms | Free open-source weather forecast API |
 
 ## Dedicated Topic & SEO Pages
 
